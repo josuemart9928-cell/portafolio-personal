@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario de contacto de Josué Martínez">
+    <title>Contacto | Josué Martínez</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Josué Martínez</h1>
+        <p>Fútbol, deportes de contacto, disciplina y familia</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="intereses.html">Intereses</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="acerca_de_mi.html">Acerca de mí</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="pagina-simple">
+            <h2>Contacto</h2>
+            <p>¿Quieres conversar sobre fútbol, UFC, boxeo o algún proyecto? Escríbeme un mensaje.</p>
+
+            <form action="#" method="post">
+                <p>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" required>
+                </p>
+                <p>
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="correo" required>
+                </p>
+                <p>
+                    <label for="asunto">Tema:</label><br>
+                    <select id="asunto" name="asunto">
+                        <option value="futbol">Fútbol y campeonatos</option>
+                        <option value="contacto">UFC y Boxeo</option>
+                        <option value="general">Saludo o consulta general</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="mensaje">Mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </p>
+                <p><button type="submit" class="boton">Enviar</button></p>
+            </form>
+
+            <p><a href="index.html">Volver al inicio</a></p>
+        </section>
+    </main>
+    <footer>
+        <p>Última actualización: <time datetime="2026-11-30">30 de noviembre de 2026</time></p>
+        <p>&copy; 2026 Josué Martínez. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
